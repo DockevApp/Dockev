@@ -49,11 +49,11 @@
 
 ### Multi-Engine Support
 Connect to multiple Docker engines and switch between them instantly:
-- Docker Desktop
-- Docker Engine
 - Colima
+- Docker Engine
 - OrbStack
 - Podman
+- Docker Desktop
 - Rancher Desktop
 - **Remote engines** via SSH (password, private key, or agent auth)
 
