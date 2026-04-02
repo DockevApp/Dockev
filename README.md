@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/hero.png" alt="Dockev" />
+  <img src="hero.png" alt="Dockev" />
 </p>
 
 <h1 align="center">Dockev</h1>
