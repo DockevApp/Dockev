@@ -5,7 +5,7 @@
 <h1 align="center">Dockev</h1>
 
 <p align="center">
-  Dockev is the visual way to work with Docker. Manage containers, images, volumes, and networks — without fighting the CLI. 
+  Dockev is a modern GUI for Docker. Manage everything about Docker in one place, no more manually typing the CLI. 
 </p>
 
 <p align="center">
@@ -13,6 +13,8 @@
 </p>
 
 ---
+
+Dockev is a modern Docker GUI for developers who have moved on from Docker Desktop. It works with headless engines like Colima, Podman, and plain Docker Engine, giving you a proper desktop app to manage your containers, images, volumes, networks, and Compose projects. Whether your engine runs using Colima on a Mac, inside WSL2 on Windows, or natively on a Linux box, Dockev connects to it the same way and gives you the same UI on top.
 
 ## Features
 
