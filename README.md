@@ -5,7 +5,7 @@
 <h1 align="center">Dockev</h1>
 
 <p align="center">
-  Dockev is a modern GUI for Docker. Manage everything about Docker in one place, no more manually typing the CLI. 
+  Dockev is a modern GUI for Docker.<br>Manage everything about Docker in one place, no more manually typing the CLI. 
 </p>
 
 <p align="center">
@@ -52,9 +52,9 @@ Dockev is a modern Docker GUI for developers who have moved on from Docker Deskt
 ### Multi-Engine Support
 Connect to multiple Docker engines and switch between them instantly:
 - Colima
+- Podman
 - Docker Engine
 - OrbStack
-- Podman
 - Docker Desktop
 - Rancher Desktop
 - **Remote engines** via SSH (password, private key, or agent auth)
